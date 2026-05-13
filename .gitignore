@@ -1,0 +1,26 @@
+# Dataset
+data/
+
+# Outputs
+outputs/
+
+# Models
+*.pt
+*.pth
+
+# Cache
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
